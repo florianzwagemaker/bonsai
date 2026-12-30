@@ -1,2 +1,2 @@
 # Bonsai
-Bidirectional Oligonucleotide Noise Stripper for Amplicon Inserts
+Bidirectional Oligonucleotide Noise Scanner for Amplicon Inserts
